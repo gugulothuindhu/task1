@@ -1,0 +1,4 @@
+column_name,description,data_type
+id,Unique identifier,int
+name,Customer name,string
+age,Customer age,int
